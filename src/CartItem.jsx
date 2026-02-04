@@ -24,7 +24,7 @@ const CartItem = ({ onContinueShopping }) => {
   }
 
   const handleCheckoutShopping = e => {
-    alert('This is an educational project that is not integrated with a payment system, but the checkout functionality could be added for future reference')
+    alert('Coming Soon')
   }
 
   const handleIncrement = item => {
